@@ -1,0 +1,127 @@
+[
+  {
+    "id": "force_capture",
+    "name": "强制提子",
+    "nameEn": "Force Capture",
+    "type": "combat",
+    "rarity": "rare",
+    "description": "立即提取气≤2的敌方棋块（上限6子）",
+    "costEnergy": 5,
+    "cooldownTurns": 4,
+    "targeting": "group",
+    "effect": {
+      "type": "FORCE_CAPTURE",
+      "maxLiberties": 2,
+      "maxStones": 6
+    },
+    "upgradeCurve": [
+      {"level": 1, "maxLiberties": 2, "maxStones": 4},
+      {"level": 2, "maxLiberties": 2, "maxStones": 6},
+      {"level": 3, "maxLiberties": 3, "maxStones": 6}
+    ],
+    "vfxText": "⚡ 天罚降临！强制提子！"
+  },
+  {
+    "id": "double_move",
+    "name": "连击",
+    "nameEn": "Double Strike",
+    "type": "combat",
+    "rarity": "epic",
+    "description": "本回合允许连下两手（第二手限制距离≤3）",
+    "costEnergy": 8,
+    "cooldownTurns": 6,
+    "targeting": "self",
+    "effect": {
+      "type": "DOUBLE_MOVE",
+      "maxDistance": 3
+    },
+    "upgradeCurve": [
+      {"level": 1, "maxDistance": 3},
+      {"level": 2, "maxDistance": 4},
+      {"level": 3, "maxDistance": 5}
+    ],
+    "vfxText": "🔥 连击！再来一手！"
+  },
+  {
+    "id": "ignore_ko",
+    "name": "无视打劫",
+    "nameEn": "Ko Breaker",
+    "type": "rule_break",
+    "rarity": "epic",
+    "description": "无视打劫规则一次，立即打回",
+    "costEnergy": 3,
+    "cooldownTurns": 8,
+    "targeting": "point",
+    "maxUsesPerGame": 1,
+    "effect": {
+      "type": "IGNORE_KO"
+    },
+    "upgradeCurve": [
+      {"level": 1, "maxUsesPerGame": 1},
+      {"level": 2, "maxUsesPerGame": 2}
+    ],
+    "vfxText": "💫 规则？我就是规则！"
+  },
+  {
+    "id": "qi_vision",
+    "name": "气数透视",
+    "nameEn": "Liberty Vision",
+    "type": "vision",
+    "rarity": "common",
+    "description": "显示所有棋块气数，持续3回合",
+    "costEnergy": 2,
+    "cooldownTurns": 3,
+    "targeting": "self",
+    "effect": {
+      "type": "QI_VISION",
+      "duration": 3
+    },
+    "upgradeCurve": [
+      {"level": 1, "duration": 3},
+      {"level": 2, "duration": 5},
+      {"level": 3, "duration": 8}
+    ],
+    "vfxText": "👁️ 洞察万象！"
+  },
+  {
+    "id": "god_move",
+    "name": "神之一手",
+    "nameEn": "Divine Move",
+    "type": "coach",
+    "rarity": "legendary",
+    "description": "AI推荐2个候选点，选一个自动落子",
+    "costEnergy": 6,
+    "cooldownTurns": 5,
+    "targeting": "self",
+    "effect": {
+      "type": "GOD_MOVE",
+      "candidates": 2
+    },
+    "upgradeCurve": [
+      {"level": 1, "candidates": 2},
+      {"level": 2, "candidates": 3}
+    ],
+    "vfxText": "✨ 天降神手！"
+  },
+  {
+    "id": "undo_ticket",
+    "name": "悔棋券",
+    "nameEn": "Undo Ticket",
+    "type": "coach",
+    "rarity": "common",
+    "description": "本局可悔棋一次",
+    "costEnergy": 1,
+    "cooldownTurns": 0,
+    "targeting": "self",
+    "maxUsesPerGame": 3,
+    "effect": {
+      "type": "UNDO"
+    },
+    "upgradeCurve": [
+      {"level": 1, "maxUsesPerGame": 1},
+      {"level": 2, "maxUsesPerGame": 2},
+      {"level": 3, "maxUsesPerGame": 3}
+    ],
+    "vfxText": "⏪ 时光倒流！"
+  }
+]

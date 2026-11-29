@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="棋心 系统架构与多厂商 API 零残留删除流程">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090a14"/>
+      <stop offset="100%" stop-color="#121324"/>
+    </linearGradient>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#d4a574"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#ff6b6b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="400" rx="18" fill="url(#archBg)"/>
+  <rect x="1" y="1" width="1198" height="398" rx="17" fill="none" stroke="#2c2d45" stroke-width="1.5"/>
+
+  <text x="600" y="42" text-anchor="middle" fill="#e8c47c" font-family="'Noto Serif SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="700" letter-spacing="3">系统架构与多厂商 API 零残留机制</text>
+
+  <!-- Node 1: Frontend -->
+  <g transform="translate(46, 76)">
+    <rect width="310" height="176" rx="14" fill="#15182b" stroke="#4a9eff" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="20" y="34" fill="#8cc2ff" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">🖥️ Web 前端</text>
+    <text x="20" y="64" fill="#d6dfee" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· HTML5 Canvas 程序化木纹棋盘</text>
+    <text x="20" y="90" fill="#d6dfee" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· 双模式交互与技能特效渲染</text>
+    <text x="20" y="116" fill="#d6dfee" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· 多厂商 API 配置弹窗 &amp; 连通测试</text>
+    <text x="20" y="142" fill="#ff9494" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· 一键删除 API（清空表单与存储）</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="356" y1="164" x2="432" y2="164" stroke="#d4a574" stroke-width="2" marker-end="url(#arrowGold)"/>
+  <text x="394" y="152" text-anchor="middle" fill="#b8a890" font-family="'Segoe UI', sans-serif" font-size="11">REST API</text>
+  <text x="394" y="182" text-anchor="middle" fill="#7f776d" font-family="'Segoe UI', sans-serif" font-size="10">no-store</text>
+
+  <!-- Node 2: Go Backend -->
+  <g transform="translate(442, 76)">
+    <rect width="316" height="176" rx="14" fill="#1a1724" stroke="#d4a574" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="20" y="34" fill="#e8c47c" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">⚙️ Go 后端服务</text>
+    <text x="20" y="64" fill="#e8dfd0" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· 裁判层：气 / 提子 / 打劫 / 计分</text>
+    <text x="20" y="90" fill="#e8dfd0" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· 技能系统与本地启发式 AI 对手</text>
+    <text x="20" y="116" fill="#e8dfd0" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· 多协议 LLM 路由（纯内存密钥）</text>
+    <text x="20" y="142" fill="#7ee2b0" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· 未配置 API 时自动降级本地引擎</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="758" y1="164" x2="834" y2="164" stroke="#d4a574" stroke-width="2" marker-end="url(#arrowGold)"/>
+  <text x="796" y="152" text-anchor="middle" fill="#b8a890" font-family="'Segoe UI', sans-serif" font-size="11">HTTPS</text>
+  <text x="796" y="182" text-anchor="middle" fill="#7f776d" font-family="'Segoe UI', sans-serif" font-size="10">Header Auth</text>
+
+  <!-- Node 3: Multi-Provider LLMs -->
+  <g transform="translate(844, 76)">
+    <rect width="310" height="176" rx="14" fill="#1b1522" stroke="#ff6b4a" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="20" y="34" fill="#ff9e86" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">🤖 多厂商大模型 API</text>
+    <text x="20" y="64" fill="#ebd9d4" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· OpenAI 兼容（DeepSeek / 通义 /</text>
+    <text x="30" y="84" fill="#ebd9d4" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">智谱 / Kimi / 硅基流动 / Ollama）</text>
+    <text x="20" y="112" fill="#ebd9d4" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· Google Gemini 原生协议</text>
+    <text x="20" y="138" fill="#ebd9d4" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">· Anthropic Claude 原生协议</text>
+  </g>
+
+  <!-- Bottom Security Bar: Zero-Residual Deletion -->
+  <g transform="translate(46, 282)">
+    <rect width="1108" height="86" rx="12" fill="#211318" stroke="#ff6b6b" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="24" y="31" fill="#ff8e8e" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700">🔒 DELETE /api/config/ai — 一键删除零残留链路</text>
+    <g transform="translate(24, 46)" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#e6d3d3">
+      <text x="0" y="18">① 原地覆写清零后端内存 Key 字节缓冲</text>
+      <text x="275" y="18">→  ② 关闭空闲 HTTP 连接池并重建 Transport</text>
+      <text x="582" y="18">→  ③ 清空活动对局 AI 提示缓存</text>
+      <text x="815" y="18">→  ④ 清空前端表单与浏览器存储</text>
+    </g>
+  </g>
+</svg>

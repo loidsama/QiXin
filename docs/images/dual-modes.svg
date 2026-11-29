@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="棋心 双模式玩法介绍">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a14"/>
+      <stop offset="100%" stop-color="#131222"/>
+    </linearGradient>
+    <linearGradient id="eduCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111a2e"/>
+      <stop offset="100%" stop-color="#141628"/>
+    </linearGradient>
+    <linearGradient id="wanCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#28151a"/>
+      <stop offset="100%" stop-color="#181423"/>
+    </linearGradient>
+    <linearGradient id="energyGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff6b4a"/>
+      <stop offset="100%" stop-color="#e8b04a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="440" rx="18" fill="url(#bg2)"/>
+  <rect x="1" y="1" width="1198" height="438" rx="17" fill="none" stroke="#2c2c44" stroke-width="1.5"/>
+
+  <!-- Section Title -->
+  <text x="600" y="44" text-anchor="middle" fill="#e8c47c" font-family="'Noto Serif SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" letter-spacing="4">双模式核心玩法</text>
+
+  <!-- LEFT: Education Mode -->
+  <g transform="translate(36, 72)">
+    <rect width="546" height="332" rx="16" fill="url(#eduCard)" stroke="#4a9eff" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <text x="28" y="44" fill="#8cc2ff" font-family="'Noto Serif SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700">📚 教育模式 · AI 围棋教练</text>
+    <text x="28" y="72" fill="#9fb2cc" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5">不背书、少术语、短反馈 —— 边下边学的智能陪练闭环</text>
+
+    <!-- Mini UI preview: Coach Hint Box -->
+    <rect x="28" y="96" width="490" height="92" rx="10" fill="#0d1424" stroke="#263c5e" stroke-width="1"/>
+    <text x="44" y="122" fill="#4a9eff" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700">💡 AI 教练实时提示</text>
+    <text x="44" y="148" fill="#dbe6f5" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">“右侧黑棋断点较多，建议先补强连接，再向中央扩张阵势。”</text>
+    <text x="44" y="172" fill="#7c96ba" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.5">裁判层负责规则与胜负判定 · 大模型专注自然语言讲解</text>
+
+    <!-- Feature rows -->
+    <g transform="translate(28, 210)" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13">
+      <rect x="0" y="0" width="236" height="44" rx="8" fill="#17233b" stroke="#29426a"/>
+      <text x="14" y="27" fill="#e6effc">🎯 7×7 / 9×9 / 13×13 棋盘</text>
+
+      <rect x="254" y="0" width="236" height="44" rx="8" fill="#17233b" stroke="#29426a"/>
+      <text x="268" y="27" fill="#e6effc">🔍 局势评估与候选点推荐</text>
+
+      <rect x="0" y="56" width="236" height="44" rx="8" fill="#17233b" stroke="#29426a"/>
+      <text x="14" y="83" fill="#e6effc">📝 局后三段式短复盘</text>
+
+      <rect x="254" y="56" width="236" height="44" rx="8" fill="#17233b" stroke="#29426a"/>
+      <text x="268" y="83" fill="#e6effc">📖 内置中国规则与术语速查</text>
+    </g>
+  </g>
+
+  <!-- RIGHT: Wanning Mode -->
+  <g transform="translate(618, 72)">
+    <rect width="546" height="332" rx="16" fill="url(#wanCard)" stroke="#ff6b4a" stroke-opacity="0.5" stroke-width="1.5"/>
+
+    <text x="28" y="44" fill="#ff967a" font-family="'Noto Serif SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700">⚔️ 万宁模式 · 技能开挂爽局</text>
+    <text x="28" y="72" fill="#cfa89f" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5">落子攒能、释放技能、连招翻盘 —— 3 分钟一局的高燃体验</text>
+
+    <!-- Energy Bar Preview -->
+    <rect x="28" y="96" width="490" height="58" rx="10" fill="#1c1118" stroke="#4f2726" stroke-width="1"/>
+    <text x="44" y="119" fill="#e8b04a" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700">⚡ 能量槽（落子 +1 · 提子 +1）</text>
+    <text x="500" y="119" text-anchor="end" fill="#f0d7b8" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700">14 / 20</text>
+    <rect x="44" y="130" width="456" height="12" rx="6" fill="#2c1c23"/>
+    <rect x="44" y="130" width="320" height="12" rx="6" fill="url(#energyGrad)"/>
+
+    <!-- 6 Skill Badges -->
+    <g transform="translate(28, 172)" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+      <rect x="0" y="0" width="154" height="62" rx="9" fill="#25161f" stroke="#4a9eff" stroke-opacity="0.6"/>
+      <text x="12" y="26" fill="#f5ead6" font-size="13.5" font-weight="700">⚡ 强制提子</text>
+      <text x="12" y="47" fill="#9fb0c8" font-size="11">直提气≤2棋块 · ⚡5</text>
+
+      <rect x="168" y="0" width="154" height="62" rx="9" fill="#25161f" stroke="#b44aff" stroke-opacity="0.65"/>
+      <text x="180" y="26" fill="#f5ead6" font-size="13.5" font-weight="700">🔥 双子连击</text>
+      <text x="180" y="47" fill="#c7a5e8" font-size="11">单回合连下两手 · ⚡8</text>
+
+      <rect x="336" y="0" width="154" height="62" rx="9" fill="#25161f" stroke="#b44aff" stroke-opacity="0.65"/>
+      <text x="348" y="26" fill="#f5ead6" font-size="13.5" font-weight="700">💫 无视打劫</text>
+      <text x="348" y="47" fill="#c7a5e8" font-size="11">破规立即打回 · ⚡3</text>
+
+      <rect x="0" y="76" width="154" height="62" rx="9" fill="#25161f" stroke="#88889a" stroke-opacity="0.5"/>
+      <text x="12" y="102" fill="#f5ead6" font-size="13.5" font-weight="700">👁️ 气数透视</text>
+      <text x="12" y="123" fill="#b4b0ba" font-size="11">全盘气数可视化 · ⚡2</text>
+
+      <rect x="168" y="76" width="154" height="62" rx="9" fill="#25161f" stroke="#ff9f1a" stroke-opacity="0.75"/>
+      <text x="180" y="102" fill="#f5ead6" font-size="13.5" font-weight="700">✨ 神之一手</text>
+      <text x="180" y="123" fill="#f0c575" font-size="11">AI 代落最优要点 · ⚡6</text>
+
+      <rect x="336" y="76" width="154" height="62" rx="9" fill="#25161f" stroke="#88889a" stroke-opacity="0.5"/>
+      <text x="348" y="102" fill="#f5ead6" font-size="13.5" font-weight="700">⏪ 悔棋券</text>
+      <text x="348" y="123" fill="#b4b0ba" font-size="11">时光倒流免失误 · ⚡1</text>
+    </g>
+  </g>
+</svg>
